@@ -1,0 +1,11 @@
+node_modules
+test-results
+*.log
+.idea
+.vscode
+dist
+*.tsbuildinfo
+.gitignore
+.git
+Dockerfile
+docker-compose-yml

@@ -1,0 +1,287 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - img
+  - banner [ref=e2]:
+    - link "Need Help? +1-646-770-2950" [ref=e17] [cursor=pointer]:
+      - /url: tel:+1-646-770-2950
+      - text: Need Help?
+      - generic [ref=e18] [cursor=pointer]: +1-646-770-2950
+    - link "AngelSense" [ref=e20] [cursor=pointer]:
+      - /url: /
+      - img "AngelSense" [ref=e21] [cursor=pointer]
+  - main [ref=e23]:
+    - generic [ref=e25]:
+      - textbox [ref=e26]
+      - img "Autism Awareness Month Sale" [ref=e28]
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]:
+            - group "Express Checkout" [ref=e32]:
+              - generic [ref=e33]: Express Checkout
+              - list [ref=e34]:
+                - listitem [ref=e35]:
+                  - button "Checkout with GPay" [ref=e37] [cursor=pointer]
+            - generic [ref=e38]: OR
+          - generic [ref=e39]:
+            - generic [ref=e41]:
+              - heading "Billing details" [level=3] [ref=e42]
+              - generic [ref=e44] [cursor=pointer]: Same as shipping details
+              - generic:
+                - paragraph [ref=e45]:
+                  - generic [ref=e46] [cursor=pointer]: Email Address
+                  - textbox "Email Address" [ref=e48]
+                - paragraph [ref=e50]:
+                  - generic [ref=e51] [cursor=pointer]: First Name
+                  - textbox "First Name" [ref=e53]
+                - paragraph [ref=e55]:
+                  - generic [ref=e56] [cursor=pointer]: Last Name
+                  - textbox "Last Name" [ref=e58]
+                - paragraph [ref=e60]:
+                  - generic [ref=e61] [cursor=pointer]: Phone
+                  - textbox "Phone" [ref=e63]
+                - paragraph [ref=e65]:
+                  - generic [ref=e66] [cursor=pointer]: Country
+                  - generic [ref=e67]:
+                    - combobox [ref=e68]
+                    - combobox "Country" [ref=e71] [cursor=pointer]:
+                      - textbox "Israel" [ref=e72] [cursor=pointer]
+                - paragraph [ref=e74]:
+                  - generic [ref=e75] [cursor=pointer]: Street address
+                  - textbox "Street address" [ref=e77]
+                - paragraph [ref=e79]:
+                  - generic [ref=e80] [cursor=pointer]: Postcode / ZIP
+                  - textbox "Postcode / ZIP" [ref=e82]
+                - paragraph [ref=e84]:
+                  - generic [ref=e85] [cursor=pointer]: City
+                  - textbox "City" [ref=e87]
+            - generic [ref=e91]:
+              - heading "Contact Information" [level=3] [ref=e92]
+              - generic [ref=e93]:
+                - paragraph [ref=e94]: Shipping Address
+                - paragraph [ref=e95]:
+                  - generic [ref=e96] [cursor=pointer]: Email Address
+                  - textbox "Email Address" [ref=e98]
+                  - generic [ref=e99]: Please enter a valid email address
+                - paragraph [ref=e100]:
+                  - generic [ref=e101] [cursor=pointer]: First Name
+                  - textbox "First Name" [ref=e103]
+                  - generic [ref=e104]: This field is required
+                - paragraph [ref=e105]:
+                  - generic [ref=e106] [cursor=pointer]: Last Name
+                  - textbox "Last Name" [ref=e108]: "*&^%$#"
+                - paragraph [ref=e111]:
+                  - generic [ref=e112] [cursor=pointer]: Phone
+                  - textbox "Phone" [ref=e114]
+                  - generic [ref=e115]: Please enter a valid cellular number without country code
+                - paragraph [ref=e116]:
+                  - generic [ref=e117] [cursor=pointer]: Country
+                  - generic [ref=e118]:
+                    - combobox [ref=e119]
+                    - combobox "Country" [ref=e122] [cursor=pointer]:
+                      - textbox "Israel" [ref=e123] [cursor=pointer]
+                - paragraph [ref=e125]:
+                  - generic [ref=e126] [cursor=pointer]: Street address
+                  - textbox "Street address" [ref=e128]
+                  - generic [ref=e129]: This field is required
+                - paragraph [ref=e130]:
+                  - generic [ref=e131] [cursor=pointer]:
+                    - text: Apartment, suite, unit, etc.
+                    - generic [ref=e132] [cursor=pointer]: (optional)
+                  - textbox "Apartment, suite, unit, etc. (optional)" [ref=e134]
+                - paragraph [ref=e136]:
+                  - generic [ref=e137] [cursor=pointer]: Postcode / ZIP
+                  - textbox "Postcode / ZIP" [ref=e139]
+                  - generic [ref=e140]: Zip code number is not valid
+                - paragraph [ref=e141]:
+                  - generic [ref=e142] [cursor=pointer]: City
+                  - textbox "City" [ref=e144]
+                  - generic [ref=e145]: This field is required
+                - paragraph [ref=e146]
+          - generic [ref=e148]:
+            - heading "Shipping Options" [level=3] [ref=e149]
+            - 'cell "Tue, Sep. 09 - Fri, Sep. 12 FREE Standard FREE Mon, Sep. 01 - Mon, Sep. 08 Express $19 Note: For remote locations or PO Box addresses, only standard shipping is available." [ref=e151]':
+              - list [ref=e152]:
+                - listitem [ref=e153]:
+                  - generic [ref=e154] [cursor=pointer]:
+                    - generic [ref=e156] [cursor=pointer]: Tue, Sep. 09 - Fri, Sep. 12
+                    - generic [ref=e157] [cursor=pointer]: FREE Standard
+                    - generic [ref=e158] [cursor=pointer]: FREE
+                - listitem [ref=e159]:
+                  - generic [ref=e160] [cursor=pointer]:
+                    - generic [ref=e162] [cursor=pointer]: Mon, Sep. 01 - Mon, Sep. 08
+                    - generic [ref=e163] [cursor=pointer]: Express
+                    - generic [ref=e164] [cursor=pointer]: $19
+              - generic [ref=e165]: "Note: For remote locations or PO Box addresses, only standard shipping is available."
+          - generic [ref=e167]:
+            - heading "Payment Options" [level=3] [ref=e168]
+            - list [ref=e169]:
+              - listitem [ref=e170]:
+                - generic [ref=e171] [cursor=pointer]:
+                  - text: Credit Card
+                  - img "Stripe" [ref=e173] [cursor=pointer]
+                - generic [ref=e174]:
+                  - generic [ref=e175]:
+                    - list
+                    - group [ref=e176]:
+                      - generic [ref=e177]:
+                        - generic [ref=e178] [cursor=pointer]:
+                          - text: Card Number
+                          - generic [ref=e179] [cursor=pointer]: "*"
+                        - generic [ref=e182]:
+                          - iframe [ref=e183]:
+                            - generic [ref=f1e1]:
+                              - generic: 0123456789０１２３４５６７８９
+                              - textbox [disabled]
+                              - generic [ref=f1e2]:
+                                - generic [ref=f1e4]:
+                                  - generic [ref=f1e7]:
+                                    - img [ref=f1e9]
+                                    - img [ref=f1e15]
+                                  - textbox "Credit or debit card number" [ref=f1e25]
+                                - textbox
+                                - textbox
+                                - textbox
+                              - textbox [disabled]
+                              - button
+                          - textbox
+                      - generic [ref=e185]:
+                        - generic [ref=e186] [cursor=pointer]:
+                          - text: Expiry Date
+                          - generic [ref=e187] [cursor=pointer]: "*"
+                        - generic [ref=e189]:
+                          - iframe [ref=e190]:
+                            - generic [ref=f2e1]:
+                              - generic: 0123456789０１２３４５６７８９
+                              - textbox [disabled]
+                              - generic [ref=f2e2]:
+                                - textbox "Credit or debit card expiration date" [ref=f2e5]
+                                - textbox
+                              - textbox [disabled]
+                              - button
+                          - textbox
+                      - generic [ref=e191]:
+                        - generic [ref=e192] [cursor=pointer]:
+                          - text: Card Code (CVC)
+                          - generic [ref=e193] [cursor=pointer]: "*"
+                        - generic [ref=e195]:
+                          - iframe [ref=e196]:
+                            - generic [ref=f3e1]:
+                              - generic: 0123456789０１２３４５６７８９
+                              - textbox [disabled]
+                              - textbox "Credit or debit card CVC/CVV" [ref=f3e5]
+                              - textbox [disabled]
+                              - button
+                          - textbox
+                      - alert
+                  - img "Secured Payment" [ref=e197]
+              - listitem [ref=e198]:
+                - generic [ref=e199] [cursor=pointer]:
+                  - text: PayPal
+                  - img "PayPal" [ref=e201] [cursor=pointer]
+              - listitem [ref=e202]:
+                - generic [ref=e203] [cursor=pointer]:
+                  - text: Google Pay
+                  - img "Google Pay" [ref=e205] [cursor=pointer]
+          - generic [ref=e206]:
+            - heading "Risk-Free Shopping" [level=3] [ref=e207]
+            - generic [ref=e208]:
+              - generic [ref=e210]:
+                - img "Simple Returns" [ref=e212]
+                - generic [ref=e213]:
+                  - generic [ref=e214]: Simple Returns
+                  - text: Changed your mind? No problem Return your order within 30-days and get a full refund.
+              - generic [ref=e216]:
+                - img "AngelSense Guarantee" [ref=e218]
+                - generic [ref=e219]:
+                  - generic [ref=e220]: AngelSense Guarantee
+                  - text: High location monitoring accuracy guaranteed!
+              - generic [ref=e222]:
+                - img "Your Information is Secure" [ref=e224]
+                - generic [ref=e225]:
+                  - generic [ref=e226]: Your Information is Secure
+                  - text: Your Information is protected by Norton™ encryption.
+        - table [ref=e229]:
+          - rowgroup [ref=e230]:
+            - row "Order Summary Saver Plan - Limited Offer! SAVE NOW" [ref=e231]:
+              - cell "Order Summary Saver Plan - Limited Offer! SAVE NOW" [ref=e232]:
+                - generic [ref=e233]:
+                  - heading "Order Summary" [level=3] [ref=e234]
+                  - heading "Saver Plan - Limited Offer!" [level=4] [ref=e235]
+                  - generic [ref=e236]:
+                    - generic [ref=e237]: SAVE
+                    - generic [ref=e238]: NOW
+          - rowgroup [ref=e239]:
+            - row "Wearable GPS Kit $229 FREE" [ref=e240]:
+              - cell "Wearable GPS Kit" [ref=e241]
+              - cell "$229" [ref=e242]: $229
+              - cell "FREE" [ref=e244]
+            - row "Service Plan* $49.99/mo" [ref=e245]:
+              - cell "Service Plan*" [ref=e246]
+              - cell [ref=e247]
+              - cell "$49.99/mo" [ref=e248]:
+                - text: $49.
+                - superscript [ref=e249]: "99"
+                - generic [ref=e250]: /mo
+            - row "Activation Fee $59 $19" [ref=e251]:
+              - cell "Activation Fee" [ref=e252]
+              - cell "$59" [ref=e253]: $59
+              - cell "$19" [ref=e255]
+          - rowgroup [ref=e256]:
+            - row "Shipping FREE Standard FREE" [ref=e257]:
+              - cell "Shipping FREE Standard FREE" [ref=e258]:
+                - list [ref=e259]:
+                  - listitem [ref=e260]:
+                    - text: Shipping
+                    - generic [ref=e261] [cursor=pointer]:
+                      - generic [ref=e262] [cursor=pointer]: FREE Standard
+                      - generic [ref=e263] [cursor=pointer]: FREE
+            - row "Have a coupon code? Apply" [ref=e264]:
+              - cell "Have a coupon code? Apply" [ref=e265]:
+                - generic [ref=e266] [cursor=pointer]: Have a coupon code?
+                - textbox "Have a coupon code?" [ref=e267]
+                - button "Apply" [ref=e268] [cursor=pointer]
+            - row "Total before tax $68.99" [ref=e269]:
+              - cell "Total before tax" [ref=e270]
+              - cell "$68.99" [ref=e271]:
+                - generic [ref=e273]:
+                  - generic [ref=e274]: $
+                  - text: "68."
+                  - superscript [ref=e275]: "99"
+            - row "Estimated Tax $12.42" [ref=e276]:
+              - cell "Estimated Tax" [ref=e277]
+              - cell "$12.42" [ref=e278]:
+                - generic [ref=e280]:
+                  - generic [ref=e281]: $
+                  - text: "12."
+                  - superscript [ref=e282]: "42"
+            - row "Order Total (USD) $81.41" [ref=e283]:
+              - cell "Order Total (USD)" [ref=e284]
+              - cell [ref=e285]
+              - cell "$81.41" [ref=e286]:
+                - strong [ref=e287]:
+                  - text: $81.
+                  - superscript [ref=e288]: "41"
+            - row "By placing my order, I agree to the terms & conditions Please accept terms and conditions Submit Your Order 30-day risk-free guarantee. * You can select wearing options like the belt & undershirt at a discount price to be shipped with your kit after submitting your order. Your subscription is one-year contract with a risk-free trial for the first 30 days." [ref=e289]:
+              - cell "By placing my order, I agree to the terms & conditions Please accept terms and conditions Submit Your Order 30-day risk-free guarantee. * You can select wearing options like the belt & undershirt at a discount price to be shipped with your kit after submitting your order. Your subscription is one-year contract with a risk-free trial for the first 30 days." [ref=e290]:
+                - paragraph [ref=e291]:
+                  - generic [ref=e292] [cursor=pointer]:
+                    - generic [ref=e293] [cursor=pointer]:
+                      - text: By placing my order, I agree to the
+                      - link "terms & conditions" [ref=e294] [cursor=pointer]:
+                        - /url: https://www.angelsense.com/term-and-conditions/
+                    - generic [ref=e295] [cursor=pointer]: Please accept terms and conditions
+                - button "Submit Your Order" [active] [ref=e296] [cursor=pointer]: Submit Your Order Submit Your Order
+                - paragraph [ref=e297]: 30-day risk-free guarantee.
+                - generic [ref=e298]: "* You can select wearing options like the belt & undershirt at a discount price to be shipped with your kit after submitting your order. Your subscription is one-year contract with a risk-free trial for the first 30 days."
+  - contentinfo [ref=e299]:
+    - generic [ref=e300]:
+      - link [ref=e302] [cursor=pointer]:
+        - /url: https://www.angelsense.com
+        - img [ref=e303] [cursor=pointer]
+      - generic [ref=e305]: © 2025 AngelSense | All Rights Reserved
+    - link "AngelSense Accessiblity" [ref=e306] [cursor=pointer]:
+      - /url: javascript:void(0);
+      - img "AngelSense Accessiblity" [ref=e307] [cursor=pointer]
+```
